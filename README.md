@@ -1,5 +1,3 @@
-<img src="photo.png" width="300" align="left" alt="Jostin Jerico Rosal">
-
 ### Hi, I'm Echo 👋
  
 **Researcher in trustworthy and explainable AI**, with 7+ years in fintech and insurtech as a business analyst, delivery lead, and engineer. Based in Seoul, South Korea 🇰🇷, originally from Legazpi City, Philippines 🇵🇭.
