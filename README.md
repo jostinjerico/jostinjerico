@@ -5,7 +5,8 @@
 **Researcher in trustworthy and explainable AI**, with 7+ years in fintech and insurtech as a business analyst, delivery lead, and engineer. Based in Seoul, South Korea 🇰🇷, originally from Legazpi City, Philippines 🇵🇭.
  
 I hold an M.S. in Data Science from SeoulTech's Explainable Intelligent Systems Lab, where I worked on grounding small language models in rules extracted from ML models so their explanations stay faithful and readable. I'm now moving toward **AI governance**: how we evaluate, audit, and explain AI systems in regulated settings like law and finance.
- 
+
+ <br>
 ### 🔬 Research
 - **Rule-grounded explanations with small language models** — first-author paper in *Processes* (2026)
 - **TRACE** — an agentic framework for contextual explanations in smart manufacturing (M.S. thesis, Excellent Master's Thesis Award)
