@@ -7,6 +7,8 @@
 I hold an M.S. in Data Science from SeoulTech's Explainable Intelligent Systems Lab, where I worked on grounding small language models in rules extracted from ML models so their explanations stay faithful and readable. I'm now moving toward **AI governance**: how we evaluate, audit, and explain AI systems in regulated settings like law and finance.
 
  <br>
+ <br>
+ 
 ### 🔬 Research
 - **Rule-grounded explanations with small language models** — first-author paper in *Processes* (2026)
 - **TRACE** — an agentic framework for contextual explanations in smart manufacturing (M.S. thesis, Excellent Master's Thesis Award)
