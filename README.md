@@ -1,4 +1,4 @@
-<img src="photo.png" width="150" align="right" alt="Jostin Jerico Rosal">
+<img src="photo.png" width="150" align="left" alt="Jostin Jerico Rosal">
 
 ## Hi, I'm Echo 👋
  
